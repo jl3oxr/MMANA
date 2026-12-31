@@ -42,10 +42,10 @@
 
 #define	VERSTR	"MMANA Ver1.77 (C) JE3HHT 1999-2000"
 #ifdef __WIN32__
-#define	VERSTR2	"build 20260923 (32bit)"
+#define	VERSTR2	"build 20270101 (32bit)"
 #endif
 #ifdef _WIN64
-#define	VERSTR2	"build 20260923 (64bit)"
+#define	VERSTR2	"build 20270101 (64bit)"
 #endif
 #define RESSTR	"MMANA Res1.16\x1a"	// RESVERと同じ値
 #define ACALSTR	"MMANA Opt1.13\x1a"	// OPTVERと同じ値
@@ -1158,7 +1158,7 @@ enum AVTYPE {
 	avFEED,
 	avSTACK,
 };
-#define	AVMAX	128		// 処理できる最適化バリアブルの最大数
+#define	AVMAX	256		// 処理できる最適化バリアブルの最大数
 // 最適化バリアブルの配列構造
 typedef struct {
 	int		Type;		// バリアブルの形式  0-ﾜｲﾔ, 1-ｴﾚﾒﾝﾄ, 2-ﾛｰﾄﾞ, 3-地上高
